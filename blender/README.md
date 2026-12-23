@@ -9,7 +9,7 @@ computer: the addon starts its inference engine from this checkout. Install
 dependencies into that external environment, then select the same interpreter
 in the panel's **Python** field.
 
-Download [CAST_B_dinov3_causal.pt](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_causal.pt)
+Download [CAST_B_dinov3_causal.pt](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_causal.pt)
 and select [CAST_B_dinov3_causal.yaml](../configs/experiment/CAST_B_dinov3_causal.yaml).
 For CAST-L, use `configs/experiment/CAST_L_dinov3_causal.yaml` with your own matching
 causal checkpoint. Supply the DINO backbone and SAM2 weights separately.

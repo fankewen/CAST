@@ -37,18 +37,19 @@ and [Mixamo](preprocess/mixamo/README.md) to build their caches.
 
 ## Model Weights
 
-CAST is available in two model families, CAST-B and CAST-L. Download the
-checkpoint for your backbone and GRACE setting and use its matching configuration:
+All seven CAST-B and CAST-L checkpoints are available on
+[Hugging Face](https://huggingface.co/pupang/CAST). Choose the checkpoint for
+your backbone and GRACE setting and use its matching configuration:
 
 | Model | Configuration | Checkpoint |
 | --- | --- | --- |
-| CAST-B · DINOv2 | [Config](configs/experiment/CAST_B_dinov2.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov2.pt) |
-| CAST-B · DINOv2 · without GRACE | [Config](configs/experiment/CAST_B_dinov2_no_grace.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov2_no_grace.pt) |
-| CAST-B · DINOv3 | [Config](configs/experiment/CAST_B_dinov3.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3.pt) |
-| CAST-B · DINOv3 · without GRACE | [Config](configs/experiment/CAST_B_dinov3_no_grace.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_no_grace.pt) |
-| CAST-L · DINOv3 | [Config](configs/experiment/CAST_L_dinov3.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_L_dinov3.pt) |
-| CAST-B · DINOv3 · causal | [Config](configs/experiment/CAST_B_dinov3_causal.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_causal.pt) |
-| CAST-B · DINOv3 · mask completion | [Config](configs/experiment/CAST_B_dinov3_mask_completion.yaml) | [Download](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_mask_completion.pt) |
+| CAST-B · DINOv2 | [Config](configs/experiment/CAST_B_dinov2.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov2.pt) |
+| CAST-B · DINOv2 · without GRACE | [Config](configs/experiment/CAST_B_dinov2_no_grace.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov2_no_grace.pt) |
+| CAST-B · DINOv3 | [Config](configs/experiment/CAST_B_dinov3.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3.pt) |
+| CAST-B · DINOv3 · without GRACE | [Config](configs/experiment/CAST_B_dinov3_no_grace.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_no_grace.pt) |
+| CAST-L · DINOv3 | [Config](configs/experiment/CAST_L_dinov3.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_L_dinov3.pt) |
+| CAST-B · DINOv3 · causal | [Config](configs/experiment/CAST_B_dinov3_causal.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_causal.pt) |
+| CAST-B · DINOv3 · mask completion | [Config](configs/experiment/CAST_B_dinov3_mask_completion.yaml) | [Download](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_mask_completion.pt) |
 
 Use the causal checkpoint for live streaming. The mask-completion checkpoint
 uses bidirectional attention with a learned masked-frame token and requires
@@ -161,7 +162,7 @@ checkpoint.
 
 ## Blender
 
-Use [CAST_B_dinov3_causal.pt](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_causal.pt)
+Use [CAST_B_dinov3_causal.pt](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_causal.pt)
 with [CAST_B_dinov3_causal.yaml](configs/experiment/CAST_B_dinov3_causal.yaml)
 for either addon. For CAST-L, provide your own matching causal checkpoint.
 

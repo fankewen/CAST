@@ -12,7 +12,7 @@ attention. Select the family that matches your causal checkpoint.
 
 Re-run preparation with a new model ID after changing model settings.
 
-Download [CAST_B_dinov3_causal.pt](https://huggingface.co/CAST-mocap/CAST/resolve/main/CAST_B_dinov3_causal.pt)
+Download [CAST_B_dinov3_causal.pt](https://huggingface.co/pupang/CAST/resolve/main/CAST_B_dinov3_causal.pt)
 for CAST-B. For CAST-L, provide your own matching causal checkpoint.
 
 ```bash

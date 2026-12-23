@@ -1,8 +1,8 @@
 # CAST: Real-Time Motion Capture for Any Skeleton Topology
 
-Pu Pang, Zhongfei Qing, Ling-Hao Chen, Songnan Li, Hua Huang, and Bo Hu.
+**ICLR 2027**
 
-**[Accepted at ICLR 2027](https://openreview.net/forum?id=HFDcgwr5dU&noteId=klfAT0vI1Q)**
+Pu Pang, Zhongfei Qing, Ling-Hao Chen, Songnan Li, Hua Huang, and Bo Hu.
 
 [Installation](docs/installation.md) · [Model Weights](#model-weights) · [Evaluation](#evaluation) · [Inference](#inference) · [Training](#training) · [Blender](#blender)
 
@@ -186,6 +186,22 @@ character with a single armature (FBX, GLB, or `.blend`), and run a video.
 See the [remote documentation](blender/remote/README.md) for deployment,
 configuration, and validation, or the [HTTP API reference](blender/remote/server/docs/API.md)
 to connect another client.
+
+## Citation
+
+If you use CAST in your research, please cite our paper.
+
+```bibtex
+@misc{pang2026castrealtimemotioncapture,
+  title={CAST: Real-Time Motion Capture for Any Skeleton Topology},
+  author={Pu Pang and Zhongfei Qing and Ling-Hao Chen and Songnan Li and Hua Huang and Bo Hu},
+  year={2026},
+  eprint={2610.14856},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2610.14856},
+}
+```
 
 ## License
 

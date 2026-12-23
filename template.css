@@ -37,9 +37,18 @@ a{ color: var(--tp-link); }
 .publication-authors sup{ margin-left: .14rem; }
 .affiliations sup{ margin-right: .15rem; }
 .author-notes{ font-size: .85rem; color: var(--tp-muted); margin-top: .35rem; }
-.publication-venue{ margin-top: .85rem; font-size: 1.15rem; font-weight: 600; }
-.publication-venue a{ color: #086e87; }
-.publication-venue a:hover, .publication-venue a:focus-visible{ text-decoration: underline; text-underline-offset: .18em; }
+.publication-venue{
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  margin-top: .4rem;
+  padding: .45rem 1.35rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #5263c7, #70409a);
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.5;
+}
 @media screen and (max-width: 768px){
   .publication-authors{ font-size: 1.05rem; gap: .12rem .8rem; }
   .affiliations{ font-size: .88rem; gap: .12rem .8rem; }

@@ -2,6 +2,8 @@
 
 Pu Pang, Zhongfei Qing, Ling-Hao Chen, Songnan Li, Hua Huang, and Bo Hu.
 
+**[Accepted at ICLR 2027](https://openreview.net/forum?id=HFDcgwr5dU&noteId=klfAT0vI1Q)**
+
 [Installation](docs/installation.md) · [Model Weights](#model-weights) · [Evaluation](#evaluation) · [Inference](#inference) · [Training](#training) · [Blender](#blender)
 
 ![CAST teaser](assets/teaser.png)
